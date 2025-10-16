@@ -7,7 +7,7 @@ const App = () => {
   const [Color , setColor] = useState(false);
 
   const colorChange = ()=>{
-    setColor(true);
+    setColor(!Color);
     console.log("clicked")
   }
   return (
